@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Vectors.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">lab6-integration</a> &gt; <a href="index.source.html" class="el_package">sample</a> &gt; <span class="el_source">Vectors.java</span></div><h1>Vectors.java</h1><pre class="source lang-java linenums">package sample;
+
+import java.util.Arrays;
+
+/**
+ * Sample utility class for vector algebra.
+ *
+ * @author nb
+ */
+public final class Vectors {
+
+    private Vectors() {}
+
+    /**
+     * Checks whether the given vectors are equal.
+     */
+    public static boolean equal(int[] a, int[] b) {
+<span class="fc" id="L18">       requireNonNullVectors(a, b);</span>
+
+<span class="fc" id="L20">        return Arrays.equals(a, b);</span>
+    }
+
+    /**
+     * Scalar multiplication of given vectors.
+     */
+    public static int scalarMultiplication(int[] a, int[] b) {
+<span class="fc" id="L27">       requireNonNullVectors(a, b);</span>
+
+<span class="fc bfc" id="L29" title="All 2 branches covered.">        if (a.length != b.length) {</span>
+<span class="fc" id="L30">            throw new IllegalArgumentException(</span>
+                  &quot;different tuple of the vectors (&quot;
+                  + a.length + &quot;, &quot; + b.length + ')');
+        }
+
+<span class="fc" id="L35">        int sum = 0;</span>
+<span class="fc bfc" id="L36" title="All 2 branches covered.">        for (int i = 0; i &lt; a.length; i++) {</span>
+<span class="fc" id="L37">           sum += a[i] * b[i];</span>
+        }
+<span class="fc" id="L39">        return sum;</span>
+    }
+
+
+    private static void requireNonNullVectors(int[] a, int[] b) {
+<span class="fc bfc" id="L44" title="All 4 branches covered.">        if (a == null || b == null) {</span>
+<span class="fc" id="L45">            throw new IllegalArgumentException(&quot;null argument&quot;);</span>
+        }
+<span class="fc" id="L47">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.15.202606040825</span></div></body></html>

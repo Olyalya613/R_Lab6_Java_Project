@@ -1,0 +1,84 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< ua.edu.sumdu:lab6-integration >--------------------
+[INFO] Building lab6-integration 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ lab6-integration ---
+[INFO] Deleting /workspace/scratch/c6a621b80016/lab6-junit6-integration/target
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (default) @ lab6-integration ---
+[INFO] argLine set to -javaagent:/home/agent/.m2/repository/org/jacoco/org.jacoco.agent/0.8.15/org.jacoco.agent-0.8.15-runtime.jar=destfile=/workspace/scratch/c6a621b80016/lab6-junit6-integration/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ lab6-integration ---
+[INFO] skip non existing resourceDirectory /workspace/scratch/c6a621b80016/lab6-junit6-integration/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ lab6-integration ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 7 source files with javac [debug target 17] to target/classes
+[WARNING] system modules path not set in conjunction with -source 17
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ lab6-integration ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ lab6-integration ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug target 17] to target/test-classes
+[WARNING] system modules path not set in conjunction with -source 17
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ lab6-integration ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running Utils: характеристичні тести початкової поведінки
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.162 s -- in Utils: характеристичні тести початкової поведінки
+[INFO] Running sample.VectorAnalysisServiceTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.682 s -- in sample.VectorAnalysisServiceTest
+[INFO] Running Vectors: характеристичні тести початкової поведінки
+[INFO] Running sample.VectorsTest$EqualTests
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in sample.VectorsTest$EqualTests
+[INFO] Running sample.VectorsTest$ScalarTests
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in sample.VectorsTest$ScalarTests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in Vectors: характеристичні тести початкової поведінки
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 57, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ lab6-integration ---
+[INFO] Building jar: /workspace/scratch/c6a621b80016/lab6-junit6-integration/target/lab6-integration-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- failsafe:3.6.0:integration-test (default) @ lab6-integration ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running sample.VectorPipelineIT
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.133 s -- in sample.VectorPipelineIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- failsafe:3.6.0:verify (default) @ lab6-integration ---
+[INFO] 
+[INFO] --- jacoco:0.8.15:report (report) @ lab6-integration ---
+[INFO] Loading execution data file /workspace/scratch/c6a621b80016/lab6-junit6-integration/target/jacoco.exec
+[INFO] Analyzed bundle 'lab6-integration' with 5 classes
+[INFO] 
+[INFO] --- jacoco:0.8.15:check (coverage-check) @ lab6-integration ---
+[INFO] Loading execution data file /workspace/scratch/c6a621b80016/lab6-junit6-integration/target/jacoco.exec
+[INFO] Analyzed bundle 'lab6-integration' with 5 classes
+[INFO] All coverage checks have been met.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.464 s
+[INFO] Finished at: 2026-11-27T17:54:54Z
+[INFO] ------------------------------------------------------------------------
